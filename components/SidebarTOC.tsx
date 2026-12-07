@@ -1,14 +1,23 @@
 "use client";
 import { useEffect, useState } from "react";
 
-const sections = [
-  { num: "01", cn: "IP 思維底層邏輯", href: "part1" },
-  { num: "02", cn: "一個發明家的故事", href: "part2" },
-  { num: "03", cn: "六個致命陷阱", href: "part3" },
-  { num: "04", cn: "30 天護城河框架", href: "part4" },
-];
+const sectionsByLocale: Record<string, { num: string; label: string; href: string }[]> = {
+  zh: [
+    { num: "01", label: "IP 思維底層邏輯", href: "part1" },
+    { num: "02", label: "一個發明家的故事", href: "part2" },
+    { num: "03", label: "六個致命陷阱", href: "part3" },
+    { num: "04", label: "30 天護城河框架", href: "part4" },
+  ],
+  en: [
+    { num: "01", label: "The IP Mindset", href: "part1" },
+    { num: "02", label: "An Inventor's Story", href: "part2" },
+    { num: "03", label: "6 Fatal IP Traps", href: "part3" },
+    { num: "04", label: "30-Day Moat Framework", href: "part4" },
+  ],
+};
 
-export default function SidebarTOC() {
+export default function SidebarTOC({ locale = "zh" }: { locale?: "zh" | "en" }) {
+  const sections = sectionsByLocale[locale];
   const [active, setActive] = useState("part1");
 
   useEffect(() => {
@@ -50,7 +59,7 @@ export default function SidebarTOC() {
                 }`}
               >
                 <span className="font-en shrink-0 opacity-50 mt-px">{s.num}</span>
-                <span>{s.cn}</span>
+                <span>{s.label}</span>
               </a>
             );
           })}
@@ -61,7 +70,7 @@ export default function SidebarTOC() {
           className="mt-8 flex items-center gap-1.5 text-xs text-warm-gray hover:text-coral transition-colors pl-3"
         >
           <span>↑</span>
-          <span>返回頂部</span>
+          <span>{locale === "en" ? "Back to top" : "返回頂部"}</span>
         </button>
       </div>
     </aside>
