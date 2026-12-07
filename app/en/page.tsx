@@ -4,6 +4,7 @@ import HeroEn from "@/components/HeroEn";
 import ArticleSection from "@/components/ArticleSection";
 import SidebarTOC from "@/components/SidebarTOC";
 import Footer from "@/components/Footer";
+import DysonTimelineEn from "@/components/DysonTimelineEn";
 
 export const metadata = {
   title: "You Remember That Startup Failure",
@@ -488,14 +489,8 @@ export default function HomeEn() {
               map for going on the offensive.
             </p>
 
-            <div className="my-8 rounded-sm overflow-hidden">
-              <Image
-                src="/images/dyson_timeline.png"
-                alt="James Dyson's timeline from rejection to empire"
-                width={1200}
-                height={480}
-                className="w-full"
-              />
+            <div className="my-8">
+              <DysonTimelineEn />
             </div>
 
             <hr className="section-rule my-8" />
