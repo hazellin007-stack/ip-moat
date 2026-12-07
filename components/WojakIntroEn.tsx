@@ -49,7 +49,7 @@ export default function WojakIntroEn() {
             {/* Top overlay — covers Chinese title */}
             <div
               className="absolute top-0 left-0 right-0 p-3"
-              style={{ background: "linear-gradient(to bottom, rgba(0,0,0,0.95) 65%, rgba(0,0,0,0.6) 80%, transparent 100%)", paddingBottom: "3rem" }}
+              style={{ background: "linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,1) 50%, rgba(0,0,0,0.5) 70%, transparent 100%)", paddingBottom: "5rem" }}
             >
               <p className="text-white font-medium text-base leading-snug">
                 This time,

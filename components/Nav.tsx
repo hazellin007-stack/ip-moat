@@ -24,9 +24,9 @@ export default function Nav() {
           href={isEn ? "/" : "/en"}
           className="flex items-center gap-1 border border-warm-gray rounded-full px-4 py-1.5 text-xs font-en text-warm-gray hover:border-charcoal hover:text-charcoal transition-colors"
         >
-          <span className={isEn ? "text-charcoal font-medium" : ""}>中</span>
+          <span className={!isEn ? "text-charcoal font-medium" : ""}>中</span>
           <span className="mx-0.5 opacity-40">/</span>
-          <span className={!isEn ? "text-charcoal font-medium" : ""}>EN</span>
+          <span className={isEn ? "text-charcoal font-medium" : ""}>EN</span>
         </Link>
       </div>
     </nav>
