@@ -6,6 +6,7 @@ import SidebarTOC from "@/components/SidebarTOC";
 import Footer from "@/components/Footer";
 import DysonTimelineEn from "@/components/DysonTimelineEn";
 import Trap01InfoEn from "@/components/Trap01InfoEn";
+import WojakIntroEn from "@/components/WojakIntroEn";
 
 export const metadata = {
   title: "You Remember That Startup Failure",
@@ -65,28 +66,7 @@ export default function HomeEn() {
           </p>
           <p className="font-medium text-charcoal">Completely legal. Nothing to sue over. Nothing to get back.</p>
 
-          <div className="my-8 grid grid-cols-2 gap-3">
-            <div className="flex flex-col items-center gap-2">
-              <span className="text-xs font-medium text-warm-gray tracking-widest uppercase">Last time</span>
-              <Image
-                src="/images/wojak_cry.png"
-                alt="Last time — crying Wojak holding a cease-and-desist letter"
-                width={1122}
-                height={1402}
-                className="w-full rounded-sm"
-              />
-            </div>
-            <div className="flex flex-col items-center gap-2">
-              <span className="text-xs font-medium text-coral tracking-widest uppercase">This time</span>
-              <Image
-                src="/images/wojak_smile.png"
-                alt="This time — confident Wojak holding a patent certificate, competitor receives the letter"
-                width={1122}
-                height={1402}
-                className="w-full rounded-sm"
-              />
-            </div>
-          </div>
+          <WojakIntroEn />
 
           <hr className="section-rule my-8" />
 
