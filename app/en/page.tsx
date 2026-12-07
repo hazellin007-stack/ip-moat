@@ -5,6 +5,7 @@ import ArticleSection from "@/components/ArticleSection";
 import SidebarTOC from "@/components/SidebarTOC";
 import Footer from "@/components/Footer";
 import DysonTimelineEn from "@/components/DysonTimelineEn";
+import Trap01InfoEn from "@/components/Trap01InfoEn";
 
 export const metadata = {
   title: "You Remember That Startup Failure",
@@ -429,20 +430,26 @@ export default function HomeEn() {
               </div>
             )}
             {"image" in trap && trap.image && (
-              <div className="mt-4 rounded-sm overflow-hidden relative">
-                <Image
-                  src={trap.image.src}
-                  alt={trap.image.alt}
-                  width={trap.image.width}
-                  height={trap.image.height}
-                  className="w-full"
-                />
-                <div className="absolute bottom-4 left-4">
-                  <span className="inline-flex items-center gap-1.5 bg-charcoal text-coral text-xs font-medium tracking-widest px-3 py-1.5 rounded-full uppercase">
-                    {trap.archetype}
-                  </span>
+              trap.num === "01" ? (
+                <div className="mt-4">
+                  <Trap01InfoEn />
                 </div>
-              </div>
+              ) : (
+                <div className="mt-4 rounded-sm overflow-hidden relative">
+                  <Image
+                    src={trap.image.src}
+                    alt={trap.image.alt}
+                    width={trap.image.width}
+                    height={trap.image.height}
+                    className="w-full"
+                  />
+                  <div className="absolute bottom-4 left-4">
+                    <span className="inline-flex items-center gap-1.5 bg-charcoal text-coral text-xs font-medium tracking-widest px-3 py-1.5 rounded-full uppercase">
+                      {trap.archetype}
+                    </span>
+                  </div>
+                </div>
+              )
             )}
             {trap.num !== "06" && <hr className="section-rule mt-8" />}
           </div>
